@@ -29,6 +29,7 @@ function ProductListItemCard({ item, onProductSelect, onAddToCart }) {
       ? item.images
       : [item.image];
 
+  // On hover, cycle through the product's images every 1.2 seconds; when hover ends, stop the timer and reset to the first image.
   useEffect(() => {
     if (!isHovered || images.length <= 1) {
       setHoverImageIndex(0);
