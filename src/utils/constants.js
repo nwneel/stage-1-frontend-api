@@ -7,6 +7,7 @@ import lordOfTheRingsHelmetImage from "../assets/Products/lord of the rings helm
 export const SALES_TAX_RATE = 0.0725;
 
 export const DEFAULT_PRODUCT_STOCK = 100;
+
 const configuredApiUrl = import.meta.env.VITE_API_URL?.trim();
 export const baseUrl = (configuredApiUrl || "http://localhost:3001").replace(
   /\/+$/,
@@ -48,8 +49,10 @@ export const defaultNewArrivals = withProductStock([
   {
     _id: "katana",
     name: "Deadpool Katanas",
-    description:
-      "The product is a set of dual katana swords inspired by the character Deadpool, complete with a back sheath for storage and transport. These replica blades are designed to resemble the weapons wielded by Deadpool in various media appearances. Perfect for fans of the anti-hero Deadpool, these swords can be used for display.",
+    description: [
+      "The product is a set of dual katana swords inspired by the character Deadpool, complete with a back sheath for storage and transport.",
+      "These replica blades are designed to resemble the weapons wielded by Deadpool in various media appearances. Perfect for fans of the anti-hero Deadpool, these swords can be used for display.",
+    ],
     category: "Anime, Katana, Marvel",
     image: deadpoolKatanaImage,
     stock: 20,
@@ -628,6 +631,102 @@ export const defaultProductLists = withProductStock([
     },
     weight: {
       ounces: 32,
+    },
+  },
+  {
+    _id: "Resident-Evil-Claire-Revolver",
+    name: "Resident Evil 2 Remake Claire Redfield SLS 60 3D Printed Revolver Prop",
+    description:
+      "Step into the terrifying streets of Raccoon City with this 3D printed Resident Evil 2 SLS 60 Revolver prop replica. Inspired by Claire Redfield's iconic sidearm, this detailed prop brings one of the most recognizable weapons from Resident Evil 2 Remake into the real world.",
+    category: "Resident Evil, Anime",
+    image: "https://i.ebayimg.com/images/g/lS4AAeSwGelrCS3I/s-l1600.webp",
+
+    images: [
+      "https://i.ebayimg.com/images/g/lS4AAeSwGelrCS3I/s-l1600.webp",
+      "https://i.ebayimg.com/images/g/jz8AAeSw0-ZrCS3I/s-l1600.webp",
+      "https://i.ebayimg.com/images/g/g1EAAeSwBPVrCS3J/s-l1600.webp",
+      "https://i.ebayimg.com/images/g/lZsAAeSwaw5rCS3J/s-l1600.webp",
+      "https://i.ebayimg.com/images/g/-m0AAeSwSitrCS3K/s-l1600.webp",
+      "https://i.ebayimg.com/images/g/lqgAAeSw1FJrCS3K/s-l1600.webp",
+    ],
+    stock: 20,
+    price: 285.95,
+    dimensions: {
+      length: 14,
+      height: 12,
+      width: 9,
+    },
+    weight: {
+      ounces: 16,
+    },
+  },
+  {
+    _id: "Resident-Evil-Leon-Revolver",
+    name: "Resident Evil Requiem Leon Kennedy Foam Revolver Replica",
+    description:
+      "The Resident Evil Requiem Foam Revolver is a non-firing cosplay prop modeled after Leon S. Kennedy's signature sidearm from Resident Evil Requiem (Resident Evil 9). Built from lightweight foam, it's designed for safe all-day convention wear, costume events, or shelf display.",
+    category: "Resident Evil, Anime",
+    image: "https://i.ebayimg.com/images/g/lS4AAeSwGelrCS3I/s-l1600.webp",
+
+    images: [
+      "https://i.ebayimg.com/images/g/pPwAAeSwRtRqTswd/s-l1600.webp",
+      "https://i.ebayimg.com/images/g/UTcAAeSw6EJqTswc/s-l1600.webp",
+    ],
+    stock: 10,
+    price: 45.95,
+    dimensions: {
+      length: 18,
+      height: 12,
+      width: 9,
+    },
+    weight: {
+      ounces: 16,
+    },
+  },
+  {
+    _id: "Resident-Evil-Alligator-Snapper",
+    name: "Resident Evil Requiem Alligator Snapper Replica Foam Gun",
+    description:
+      "The Alligator Snapper Replica - Resident Evil Requiem (High-Density Foam) is a non-firing cosplay prop modeled after Leon S. Kennedy's standard-issue DSO handgun in Resident Evil Requiem. Crafted from lightweight high-density foam, it stays comfortable to carry all day at conventions or display on a gaming shelf.",
+    category: "Resident Evil, Anime",
+    image: "https://i.ebayimg.com/images/g/33cAAeSwn0ZqTs9k/s-l1600.webp",
+
+    images: [
+      "https://i.ebayimg.com/images/g/33cAAeSwn0ZqTs9k/s-l1600.webp",
+      "https://i.ebayimg.com/images/g/mzIAAeSw94lqTs9l/s-l1600.webp",
+    ],
+    stock: 10,
+    price: 45.95,
+    dimensions: {
+      length: 18,
+      height: 12,
+      width: 9,
+    },
+    weight: {
+      ounces: 16,
+    },
+  },
+  {
+    _id: "Resident-Evil-Hand-Cannon",
+    name: "Resident Evil Redemption Hand Cannon Foam Replica",
+    description:
+      "The Resident Evil Redemption Hand Cannon Foam Replica is a full-size, lightweight cosplay and display prop modeled after the break-action single-shot hand cannon from Resident Evil Requiem.",
+    category: "Resident Evil, Anime",
+    image: "https://i.ebayimg.com/images/g/DGMAAeSwsJJq8r-L/s-l1600.webp",
+
+    images: [
+      "https://i.ebayimg.com/images/g/DGMAAeSwsJJq8r-L/s-l1600.webp",
+      "https://i.ebayimg.com/images/g/-gEAAeSwGLRq8r-K/s-l1600.webp",
+    ],
+    stock: 10,
+    price: 45.95,
+    dimensions: {
+      length: 18,
+      height: 12,
+      width: 9,
+    },
+    weight: {
+      ounces: 16,
     },
   },
 ]);

@@ -16,6 +16,7 @@ const franchises = [
   "Lord of the Rings",
   "Marvel",
   "Rambo",
+  "Resident Evil",
   "Silent Hill",
   "Star Wars",
 ];
