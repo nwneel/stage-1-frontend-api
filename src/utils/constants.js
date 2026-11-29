@@ -729,6 +729,35 @@ export const defaultProductLists = withProductStock([
       ounces: 16,
     },
   },
+  {
+    _id: "kill-bill-3-piece-sword-set",
+    name: "Kill Bill O Ren Ishii Handmade Hand Forged Carbon Steel Samurai Katana Sword",
+    description:
+      "This exquisite set includes three pieces of Katana Samurai Swords, perfect for fans of the Kill Bill movie series. Each sword is meticulously crafted to resemble the iconic weapons used in the films, with a stunning array of intricate designs and symbols that pay homage to the Samurai culture of Japan. Made from high-quality materials, these swords are not only visually stunning but also incredibly durable. They are perfect for collectors and martial arts enthusiasts alike. Whether you're looking to add to your collection or simply want to impress your friends and family, this Complete Selection Bill, Bride, and Budd 3 pieces Katana Samurai Sword Set is sure to exceed your expectations.",
+    category: "Kill Bill, Katana",
+    image: "https://i.ebayimg.com/images/g/AMwAAOSwnwJnjBZu/s-l1600.webp",
+
+    images: [
+      "https://i.ebayimg.com/images/g/AMwAAOSwnwJnjBZu/s-l1600.webp",
+      "https://i.ebayimg.com/images/g/eUwAAOSwL8RnjBZt/s-l1600.webp",
+      "https://i.ebayimg.com/images/g/JQ8AAOSwEz9njBZu/s-l1600.webp",
+      "https://i.ebayimg.com/images/g/TxEAAOSwsRBnjBZz/s-l1600.webp",
+      "https://i.ebayimg.com/images/g/zhkAAOSwa99njBZv/s-l1600.webp",
+      "https://i.ebayimg.com/images/g/XdcAAOSw-aBnjBZw/s-l1600.webp",
+      "https://i.ebayimg.com/images/g/bNEAAeSwcztpXWmX/s-l1600.webp",
+      "https://i.ebayimg.com/images/g/B6EAAOSwGGlnjBZw/s-l1600.webp",
+    ],
+    stock: 30,
+    price: 350.55,
+    dimensions: {
+      length: 39,
+      height: 12,
+      width: 8,
+    },
+    weight: {
+      ounces: 80,
+    },
+  },
 ]);
 
 export const allProducts = Array.from(
