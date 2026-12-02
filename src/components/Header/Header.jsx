@@ -344,7 +344,11 @@ function Header({
       </div>
       {isSignedIn ? (
         <div className="header__signed-in">
-          <div className="header__user-menu" onBlur={handleUserMenuBlur}>
+          <div
+            className="header__user-menu"
+            onBlur={handleUserMenuBlur}
+            onMouseLeave={() => setIsUserMenuOpen(false)}
+          >
             <button
               aria-expanded={isUserMenuOpen}
               aria-haspopup="true"

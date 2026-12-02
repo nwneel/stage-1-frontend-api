@@ -10,14 +10,6 @@ function getReviewsStorageKey(productId) {
 }
 
 function ProductPage({ product, onAddToCart }) {
-  const descriptionParagraphs = (
-    Array.isArray(product.description)
-      ? product.description
-      : [product.description ?? ""]
-  )
-    .flatMap((paragraph) => paragraph.split(/\r?\n[ \t]*\r?\n/))
-    .map((paragraph) => paragraph.trim())
-    .filter(Boolean);
   const [quantity, setQuantity] = useState(1);
   const [isReviewOpen, setIsReviewOpen] = useState(false);
   const [selectedRating, setSelectedRating] = useState(0);
