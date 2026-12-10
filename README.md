@@ -2,7 +2,7 @@
 
 Project Description:
 
-An ecommerce store where users can order a variety of items from my store. When the user enters the page, they can search for products using the search box which will take them to products that match the description of the items they are looking for and add items to the shopping cart as well as remove items from the shopping cart. The page also features a drop-down menu that shows you different categories of the products available. I created an API key through Shipstation which will generate shipping costs by carrier which is determined by the weight and dimensions of the product and where the order is going. The API interaction occurs after you enter in the shipping information which provides multiple shipping options from different carriers. .
+An ecommerce store where users can order a variety of items from my store. When the user enters the page, they can search for products using the search box which will take them to products that match the description of the items they are looking for and add items to the shopping cart as well as remove items from the shopping cart. The page also features a drop-down menu that shows you different categories of the products available. I created an API key through Shipstation which will generate shipping costs by carrier which is determined by the weight and dimensions of the product and where the order is going. The API interaction occurs after you enter in the shipping information which provides multiple shipping options from different carriers.
 
 Project Pitch video: https://drive.google.com/file/d/1mcCxw2_sF0CMBE9yC8TWMWcxm-721b5N/view?usp=sharing
 
