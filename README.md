@@ -39,6 +39,18 @@ Vite starts the development server on port 3000 and opens the app in your browse
 
 ## Deploy
 
-The production build deploys the frontend only. Features that call an API (such as authentication, shipping rates, or email) also require their API service to be deployed and the frontend's API URLs configured for that service.
+### Set up GitHub Pages
 
-Deployment Link: https://nwneel.github.io/stage-1-frontend-api/;
+This project publishes its Vite production build to the `gh-pages` branch.
+
+1. Push the project to the `stage-1-frontend-api` repository on GitHub.
+2. From the project directory, install dependencies if needed with `npm install`.
+3. Run `npm run deploy`. The `predeploy` script builds the app, then `gh-pages` publishes the `dist` folder to the `gh-pages` branch.
+4. In the GitHub repository, open **Settings > Pages**. Under **Build and deployment**, choose **Deploy from a branch**, select `gh-pages` and `/(root)`, then save.
+5. After GitHub Pages finishes deploying, open the site at the URL below.
+
+To publish later changes, push them to GitHub and run `npm run deploy` again. The production Vite base path is already configured for this repository's Pages URL; update it in `vite.config.js` if you deploy under a different repository path.
+
+GitHub Pages hosts static files only. The Vite proxy and `.env.local` settings are for local development/preview and are not deployed. For production authentication, password resets, or shipping rates, deploy a backend API separately and configure the frontend to use it. Set `VITE_API_URL` to the deployed API base URL in the environment used to build the site. Keep credentials such as the ShipStation API key on the server; do not put them in frontend code or publish them as `VITE_` variables.
+
+Deployment link: https://nwneel.github.io/stage-1-frontend-api/
