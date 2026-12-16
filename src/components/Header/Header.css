@@ -331,7 +331,14 @@
   .header__search-form {
     flex-basis: 100%;
     max-width: none;
+    justify-content: center;
     order: 3;
+  }
+
+  .header__sign-in-up {
+    justify-content: center;
+    margin-left: 0;
+    width: 100%;
   }
 
   .header__search-suggestions {
