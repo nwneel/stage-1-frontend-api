@@ -762,7 +762,7 @@ export const defaultProductLists = withProductStock([
     _id: "musashi-Suikoden-Tachi-Katana",
     name: "Musashi Suikoden Tachi Katana Hand Forged High Carbon Steel Japanese Sword",
     description:
-      "The Resident Evil Redemption Hand Cannon Foam Replica is a full-size, lightweight cosplay and display prop modeled after the break-action single-shot hand cannon from Resident Evil Requiem.",
+      "Tachi sword featuring a hand-forged high carbon steel blade and ornate copper fittings sculpted with imagery from the Suikoden (Water Margin) stor.",
     category: "katana, sword",
     image: "https://i.ebayimg.com/images/g/db0AAeSwHQBp3eIK/s-l1600.webp",
 
