@@ -259,7 +259,7 @@ export const defaultProductLists = withProductStock([
     name: "Legend of Zelda Master Skyward Sword Full Size Metal Replica with Wall Display",
     description:
       "The Legend of Zelda Master Sword has a glossy metallic blue metal hilt and guard. The hilt has hand painted green accents signature of the Skyward Sword. Golden painted accents adorn the guard to make the piece pop.  The 440 stainless steel blade comes with a factory edge and the Triforce symbol etched on both sides of the blade. Included is a wooden wall plaque so you can proudly display your piece.  The plaque is silkscreened with a golden Triforce symbol and darkened around the outer edges.",
-    category: "Anime, Fantasy Swords, Swords",
+    category: "Anime, Fantasy Swords, Swords, Medieval Swords",
     image: "https://i.ebayimg.com/images/g/xVwAAeSwqGRpXCoF/s-l1600.webp",
     stock: 10,
     price: 111.55,
@@ -404,7 +404,7 @@ export const defaultProductLists = withProductStock([
     description:
       "Step into Middle-earth with the Sting Sword, an iconic foam replica from Lord of the Rings. This 28-inch short sword is crafted for cosplay, collection, or display purposes, featuring a detailed 20-inch silver foam blade engraved with Elvish script and shaped for battle precision. The 8-inch brown foam handle is meticulously designed with golden accents, replicating the sword's intricate craftsmanship from the films. Ideal for cosplayers and fans of Frodo Baggins, this lightweight sword includes a matching foam scabbard with detailed embellishments for added authenticity. Whether you're recreating legendary moments from the films or adding it to your fantasy collection, this Sting Sword brings a perfect balance of safety, design, and craftsmanship for every fan of the series.",
 
-    category: "Anime, fantasy sword",
+    category: "Anime, fantasy sword, medieval",
     image: "https://i.ebayimg.com/images/g/AE0AAeSwVKVqAUht/s-l1600.webp",
     stock: 10,
     price: 45.65,
@@ -518,7 +518,7 @@ export const defaultProductLists = withProductStock([
     name: "United Cutlery Lord of the Rings: Sword Of Samwise",
     description:
       "23.5 inch (59.69cm) overall. 15.5 inch (39.37cm) stainless blade. Leaf-shaped, double-edged blade with a wide fuller down its center. The swords serial number and copyright marks adorn the fuller. Curved crossguard. Licensed replica of the actual Weta Workshop sword prop wielded in the Lord of the Rings films by New Line Cinema. Comes with a wooden display stand and a certificate of authenticity. Boxed.",
-    category: "fantasy sword",
+    category: "fantasy sword, medieval sword",
     image: "https://i.ebayimg.com/images/g/hEwAAeSwrBFqg4ya/s-l1600.webp",
     images: [
       "https://i.ebayimg.com/images/g/hEwAAeSwrBFqg4ya/s-l1600.webp",
@@ -834,11 +834,10 @@ export function getProductsByCategory(categoryName) {
       return prodCat.includes("helmet");
     }
 
-    if (
-      normalizedCategory === "combat knives" ||
-      normalizedCategory === "combat knives"
-    ) {
-      return prodCat.includes("combat knives");
+    if (normalizedCategory === "combat knives") {
+      return (
+        prodCat.includes("combat knives") || prodCat.includes("combat-knives")
+      );
     }
 
     if (normalizedCategory === "shield" || normalizedCategory === "shields") {
@@ -860,17 +859,14 @@ export function getProductsByCategory(categoryName) {
     }
 
     if (
-      normalizedCategory === "combat knives" ||
-      normalizedCategory === "combat knives"
-    ) {
-      return prodCat.includes("combat knives");
-    }
-
-    if (
       normalizedCategory === "pocket knives" ||
       normalizedCategory === "pocket knives"
     ) {
       return prodCat.includes("pocket knives");
+    }
+
+    if (normalizedCategory === "fantasy swords") {
+      return prodCat.includes("fantasy") && prodCat.includes("sword");
     }
 
     if (
@@ -878,6 +874,10 @@ export function getProductsByCategory(categoryName) {
       normalizedCategory.includes(prodCat)
     ) {
       return true;
+    }
+
+    if (normalizedCategory === "medieval swords") {
+      return prodCat.includes("medieval") && prodCat.includes("sword");
     }
 
     if (normalizedCategory.includes("anime") && prodCat.includes("anime"))

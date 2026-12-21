@@ -31,6 +31,9 @@ function ProductPage({ product, onAddToCart }) {
     Array.isArray(product.images) && product.images.length > 0
       ? product.images
       : [product.image];
+  const descriptionParagraphs = Array.isArray(product.description)
+    ? product.description
+    : [product.description];
   const [selectedImageIndex, setSelectedImageIndex] = useState(0);
 
   useEffect(() => {
